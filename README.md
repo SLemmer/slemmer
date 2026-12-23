@@ -10,6 +10,10 @@ I founded **Hustle** to bring modern video technology to sports training, making
 
 [Hustle](https://www.trainwithhustle.com/) is a commercial iOS and Android video coaching platform currently used by **Stanford Men's Basketball**.
 
+🎥 **[Watch Stanford Men's Basketball using Hustle during practice](https://youtube.com/shorts/7uEStr69u8k)**
+
+See how Stanford uses Hustle to deliver immediate video feedback to players during high-intensity practices.
+
 ### Core Capabilities
 
 - **Retroactive Recording:** Capture important moments after they happen.
